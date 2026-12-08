@@ -13,6 +13,7 @@ and adds repository-level validation, deterministic packaging, tests, and CI.
 | --- | --- |
 | [`deep-research`](skills/deep-research/SKILL.md) | Deep multi-source investigation with selective verification and adaptive, citation-backed Markdown report artifacts—not ordinary lookups or one-URL summaries |
 | [`docx`](skills/docx/SKILL.md) | Creating, inspecting, editing, converting, and rendering Microsoft Word `.docx` documents, including PDF export and PNG page rendering for visual review |
+| [`frontend-design`](skills/frontend-design/SKILL.md) | Designing and building web and app interfaces that look made for their product: a rolled visual direction, colour, type, composition, pictures, plain copy, a fresh-eyes review and a DESIGN.md record |
 | [`humanizer`](skills/humanizer/SKILL.md) | Rewriting supplied prose to remove formulaic AI-writing patterns while preserving facts, tone, and voice |
 | [`pdf`](skills/pdf/SKILL.md) | PDF-native extraction, creation, rendering, page operations, forms, security, redaction, conversion, explicit OCR routing, and searchable-PDF composition |
 | [`pptx`](skills/pptx/SKILL.md) | Building, inspecting, editing, and converting Microsoft PowerPoint `.pptx` presentations |
